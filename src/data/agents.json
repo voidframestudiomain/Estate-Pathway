@@ -1,0 +1,50 @@
+[
+  {
+    "id": "a1",
+    "slug": "meera-kapoor",
+    "name": "Meera Kapoor",
+    "title": "Luxury Residential Specialist",
+    "phone": "+91 98200 11223",
+    "email": "meera@primeestates.example",
+    "photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80",
+    "bio": "Fifteen years closing Mumbai's most exclusive sea-facing homes. Meera has represented buyers and sellers across Juhu, Bandra and Worli with over ₹900 Cr in career transactions.",
+    "languages": ["English", "Hindi", "Marathi"],
+    "listingsClosed": 214
+  },
+  {
+    "id": "a2",
+    "slug": "arjun-nair",
+    "name": "Arjun Nair",
+    "title": "Bengaluru Market Lead",
+    "phone": "+91 98450 44556",
+    "email": "arjun@primeestates.example",
+    "photo": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=80",
+    "bio": "Former tech PM turned realtor, Arjun specialises in East Bengaluru apartments and commercial investments, with deep expertise in rental-yield analysis for NRI buyers.",
+    "languages": ["English", "Kannada", "Malayalam", "Hindi"],
+    "listingsClosed": 168
+  },
+  {
+    "id": "a3",
+    "slug": "ishani-desai",
+    "name": "Ishani Desai",
+    "title": "Holiday Homes & Land",
+    "phone": "+91 98700 77889",
+    "email": "ishani@primeestates.example",
+    "photo": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=800&q=80",
+    "bio": "Ishani curates second homes, heritage properties and investment land across Goa, Alibaug and the Himalayan belt — including title diligence and rental-management handover.",
+    "languages": ["English", "Hindi", "Gujarati", "Konkani"],
+    "listingsClosed": 132
+  },
+  {
+    "id": "a4",
+    "slug": "vikram-malhotra",
+    "name": "Vikram Malhotra",
+    "title": "NCR Premium Residences",
+    "phone": "+91 98110 33445",
+    "email": "vikram@primeestates.example",
+    "photo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=800&q=80",
+    "bio": "Two decades on Golf Course Road. Vikram advises CXOs and diplomats relocating to Gurgaon and Delhi, from shortlist to registry, with a concierge-level buying experience.",
+    "languages": ["English", "Hindi", "Punjabi"],
+    "listingsClosed": 245
+  }
+]
